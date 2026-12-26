@@ -12,4 +12,7 @@ MPL-2.0, changed or not: you may not relicense them or remove their notices. The
 license grants no rights to names or logos. See [LICENSE](LICENSE) for the full
 terms.
 
+Versions published earlier under AGPL-3.0 stay available under that license to
+anyone who received them.
+
 Questions: [hey@skift.work](mailto:hey@skift.work)
